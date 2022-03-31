@@ -116,3 +116,9 @@ Remove re-creation of objects in tree clusters. This gives us the ability to cha
 Scenarios:
 * fast highlighting on the flame diagram - changing the color of some nodes
 * simple comparison of nodes by reference - can be used in event callbacks
+
+## Demo UX
+
+* move flame chart tree data generating to web worker
+* implement random waterfall data generator
+* implement random marks generator
