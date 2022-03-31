@@ -1,5 +1,3 @@
-# Road map
-
 ## Trace event support
 
 ### Chrome
