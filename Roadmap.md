@@ -20,7 +20,7 @@ Need to explore.
 
 ## Global
 
-### Prompt
+### Tooltip
 
 * Link support
 * Image support
@@ -108,7 +108,7 @@ Need to explore.
 
 * Builded and available version of flame-chart-js in every branch
 
-## DX Users
+## User's DX
 
 ### Quick changes in the flame chart tree
 
