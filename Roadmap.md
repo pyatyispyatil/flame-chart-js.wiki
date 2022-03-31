@@ -31,8 +31,8 @@ Need to explore.
 
 * Menu engine
 * appearance settings
-* * manual settings
-* * themes
+  * manual settings
+  * themes
 * loading other data
 * save current data to file
 * help
@@ -46,9 +46,9 @@ Need to explore.
 * saving the appearance of the interface in localstorage or elsewhere
 * plugins can move between each other
 * dynamic grid
-* * the plugin can be placed anywhere, but it must be attached to another plugin or side (left, right, top, bottom)
-** plugin resizing
-** dynamic creation of switching plugin
+  * the plugin can be placed anywhere, but it must be attached to another plugin or side (left, right, top, bottom)
+  * plugin resizing
+  * dynamic creation of toggle plugin
 
 ### Timeframe selection
 
@@ -59,14 +59,14 @@ Need to explore.
 ### Flame chart
 
 * appearance of spans
-** span with stripes
-** span with line
+  * span with stripes
+  * span with line
 * compound spans with intervals (like waterfall spans)
 
 ### Waterfall
 
 * appearance of spans
-** span with stripes
+  * span with stripes
 
 ### New plugins
 
