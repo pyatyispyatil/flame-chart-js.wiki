@@ -57,7 +57,7 @@ Need to explore.
 * chart based on node type - each type in flame chart data or waterfall data must be represented by a different line in the chart
 * visual configuration - users must choose what data they want to see
 
-### Flame diagram
+### Flame chart
 
 * appearance of spans
 ** span with stripes
@@ -101,7 +101,7 @@ Need to explore.
 
 ### CI
 
-* Embedded and available version of flame-chart-js in every branch
+* Builded and available version of flame-chart-js in every branch
 
 ## DX Users
 
