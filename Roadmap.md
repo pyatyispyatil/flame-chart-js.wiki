@@ -6,7 +6,6 @@ Take part of the [Overlooker project](https://github.com/overlookerjs/overlooker
 
 #### Improvements
 
-* Add screenshot plugin
 * Additional information in tooltip
 * Add resource metrics (total downloaded size, etc.)
 * Support for source maps - for function names and call stacks
@@ -88,6 +87,12 @@ Need to explore.
 
 * ability to search in flame diagram or waterfall data
 * Highlight nodes
+
+#### Images plugin
+
+* the ability to place an array of images on the timeline
+* while zoom in/out the behavior should be similar to the marks plugin
+* full size view in tooltip
 
 ## DX
 
