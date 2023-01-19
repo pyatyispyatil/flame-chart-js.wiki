@@ -94,23 +94,27 @@ Need to explore.
 * while zoom in/out the behavior should be similar to the marks plugin
 * full size view in tooltip
 
+#### Flame Graph plugin
+
+* the ability to select any node on a flame chart or interval and see statistical information about how long each function call takes on average
+
 ## DX
 
-### Eslint and prettier
+### Eslint and prettier ✅
 
-### Typescript
+### Typescript ✅
 
 ### Build
 
-* dist with clear typed js files
+* dist with clear typed js files ✅
 
 ### CI
 
-* Builded and available version of flame-chart-js in every branch
+* Builded and available version of flame-chart-js in every branch ✅
 
 ## User's DX
 
-### Quick changes in the flame chart tree
+### Quick changes in the flame chart tree ✅
 
 Remove re-creation of objects in tree clusters. This gives us the ability to change nodes by reference, followed by fast rendering without any expensive processing.
 Scenarios:
