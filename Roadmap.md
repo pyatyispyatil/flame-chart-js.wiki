@@ -98,21 +98,21 @@ Need to explore.
 
 * the ability to select any node on a flame chart or interval and see statistical information about how long each function call takes on average
 
-## DX
+## DX ✅
 
 ### Eslint and prettier ✅
 
 ### Typescript ✅
 
-### Build
+### Build ✅
 
 * dist with clear typed js files ✅
 
-### CI
+### CI ✅
 
 * Builded and available version of flame-chart-js in every branch ✅
 
-## User's DX
+## User's DX ✅
 
 ### Quick changes in the flame chart tree ✅
 
