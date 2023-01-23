@@ -52,7 +52,7 @@ Need to explore.
 
 ### Timeframe selection
 
-* added support for the waterfall plugin - each range in the waterfall data should increase the line by 1 digit each time (same as for the flame chart)
+* added support for the waterfall plugin - each range in the waterfall data should increase the line by 1 digit each time (same as for the flame chart) ✅
 * chart based on node type - each type in flame chart data or waterfall data must be represented by a different line in the chart
 * visual configuration - users must choose what data they want to see
 
@@ -111,7 +111,6 @@ Need to explore.
 ### CI ✅
 
 * Builded and available version of flame-chart-js in every branch ✅
-
 ## User's DX ✅
 
 ### Quick changes in the flame chart tree ✅
@@ -123,6 +122,6 @@ Scenarios:
 
 ## Demo UX
 
-* move flame chart tree data generating to web worker
-* implement random waterfall data generator
+* move flame chart tree data generating to web worker ❌
+* implement random waterfall data generator ✅
 * implement random marks generator
