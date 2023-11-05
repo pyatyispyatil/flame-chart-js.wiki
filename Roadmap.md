@@ -59,14 +59,14 @@ Need to explore.
 ### Flame chart
 
 * appearance of spans
-  * span with stripes
+  * span with stripes ✅
   * span with line
 * compound spans with intervals (like waterfall spans)
 
 ### Waterfall
 
-* appearance of spans
-  * span with stripes
+* appearance of spans ✅
+  * span with stripes ✅
 
 ### New plugins
 
@@ -124,4 +124,4 @@ Scenarios:
 
 * move flame chart tree data generating to web worker ❌
 * implement random waterfall data generator ✅
-* implement random marks generator
+* implement random marks generator ✅
